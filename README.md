@@ -20,7 +20,7 @@ A full-stack appointment scheduling system with three roles:
 ## Quick start
 
 You need **Python 3.10+** and **Node.js 18.13+** (20 or 22 recommended).
-
+(IMPORTANT!! USE THIS IN VSCODE: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force)
 ### 1. Backend (terminal 1)
 
 ```bash
